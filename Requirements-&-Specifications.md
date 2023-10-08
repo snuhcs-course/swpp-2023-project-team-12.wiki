@@ -508,7 +508,7 @@ Details will be provided later
 ### Main Screen & Missions Screen
 <img src="./docs/images/WireFrame_Specific_Main Screen & Missions Screen.png">
 
-## MyPage Screens
+### MyPage Screens
 <img src="./docs/images/WireFrame_Specific_MyPage.png">
 
 ### Single Mode Screens
