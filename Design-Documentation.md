@@ -6,7 +6,9 @@
 
 <img src="./docs/images/System Architecture.png">
 
-Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model bding MySQL, and our server will be deployed using AWS. 
+Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model bding MySQL, and our server will be deployed using AWS.
+
+Furthermore, one of the most crucial aspects we need to implement in creating our application is real-time tracking of the user's location and determining whether the user is actually running or using another mode of transportation. To achieve this, we intend to utilize the Google Maps API and the Activity Transition API. By leveraging these tools, we anticipate that we will be able to provide users with more accurate information.
 
 ### Class Diagrams and Data Models
 
@@ -57,9 +59,9 @@ Every components, classes, and functions would be tested using following framewo
 We chose 8 user stories for acceptance test. 
 
 ### 1) Single-Mode – Measuring Running Records
-As a user who wants to check running records like distance, time, and pace,
-I can set goals and start running in single mode,
-so that I can record and save my running data for future reference.
+**As** a user who wants to check running records like distance, time, and pace,
+**I can** set goals and start running in single mode,
+**so that** I can record and save my running data for future reference.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to check running records like distance, time, and pace.  
@@ -68,9 +70,9 @@ User Acceptance Criteria : <br/>
 **And** the running data should be saved for future reference.
 
 ### 2) Single-Mode - Missions
-As a user who wants to make running more engaging,
-I can set goals and start running in single mode, completing various missions provided by the application,
-so that I can enjoy a workout that involves more than just time and distance.
+**As** a user who wants to make running more engaging,
+**I can** set goals and start running in single mode, completing various missions provided by the application,
+**so that** I can enjoy a workout that involves more than just time and distance.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to make running more engaging.  
@@ -80,9 +82,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 3) Multi-Mode – Create Room
-As a user who wants to compete with others in running but can't find a suitable room,
-I can create a room by setting a group name, distance, start time, number of participants, tags, and more,
-so that I can create a virtual space where I can run the distance I want at the time I choose.
+**As** a user who wants to compete with others in running but can't find a suitable room,
+**I can** create a room by setting a group name, distance, start time, number of participants, tags, and more,
+**so that** I can create a virtual space where I can run the distance I want at the time I choose.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to compete with others in running but can't find a suitable room.  
@@ -90,9 +92,9 @@ User Acceptance Criteria : <br/>
 **Then** the user should be able to create a virtual space where they can run the desired distance at the chosen time.
 
 ### 4) Multi-Mode – Room List
-As a user who wants to compete with others,
-I can search for rooms that match my criteria on the room list screen,
-so that I can join a race with other participants.
+**As** a user who wants to compete with others,
+**I can** search for rooms that match my criteria on the room list screen,
+**so that** I can join a race with other participants.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to compete with others.  
@@ -102,9 +104,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 5) Multi-Mode – Waiting Screen
-As a user who has joined a room that matches my criteria,
-I can wait until the race starts and leave the room if I decide not to participate,
-so that I can see the remaining time until the race begins and who else is participating.
+**As** a user who has joined a room that matches my criteria,
+**I can** wait until the race starts and leave the room if I decide not to participate,
+**so that** I can see the remaining time until the race begins and who else is participating.
 
 
 User Acceptance Criteria : <br/>
@@ -117,9 +119,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 6) Multi-Mode – Race Screen
-As a user participating in a running race,
-I can compete in real-time to reach the goal distance quickly while monitoring my distance and elapsed time,
-so that I can adjust my pace based on real-time information and motivate myself through competition.
+**As** a user participating in a running race,
+**I can** compete in real-time to reach the goal distance quickly while monitoring my distance and elapsed time,
+**so that** I can adjust my pace based on real-time information and motivate myself through competition.
 
 
 User Acceptance Criteria : <br/>
@@ -129,9 +131,9 @@ User Acceptance Criteria : <br/>
 **And** the user should be able to adjust their pace based on real-time information.
 
 ### 7) Reward System
-As a user who needs extra motivation for exercise,
-I can earn experience points (exp) and badges by completing missions in single mode or competing with others in multi-mode,
-so that I can level up and feel a sense of achievement by collecting badges.
+**As** a user who needs extra motivation for exercise,
+**I can** earn experience points (exp) and badges by completing missions in single mode or competing with others in multi-mode,
+**so that** I can level up and feel a sense of achievement by collecting badges.
 
 User Acceptance Criteria : <br/>
 **Given** a user who needs extra motivation for exercise.  
@@ -141,9 +143,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 8) History
-As a user who wants to review past running records,
-I can view my running records on the history page,
-so that I can see how my running performance has improved over time and track my consistency.
+**As** a user who wants to review past running records,
+**I can** view my running records on the history page,
+**so that** I can see how my running performance has improved over time and track my consistency.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to review past running records.  

@@ -353,9 +353,9 @@
 ## Functional Requirements - User Stories
 
 ### 1. Sign In
-As a user with an account,
-I can submit my email and password to authenticate myself,
-so that I can retrieve my application usage records from the database.
+**As** a user with an account,
+**I can** submit my email and password to authenticate myself,
+**so that** I can retrieve my application usage records from the database.
 
 User Acceptance Criteria : **Given** a user with an account.  
 **When** the user submits their email and password to authenticate themselves.  
@@ -366,9 +366,9 @@ User Acceptance Criteria : **Given** a user with an account.
 
 
 ### 2. Sign Up
-As a user without an account,
-I want to input my email, password, height, weight, gender, and more,
-so that the application can create a new account for me after confirming ownership of the provided email.
+**As** a user without an account,
+**I want** to input my email, password, height, weight, gender, and more,
+**so that** the application can create a new account for me after confirming ownership of the provided email.
 
 User Acceptance Criteria : <br/>
 **Given** a user without an account.  
@@ -377,9 +377,9 @@ User Acceptance Criteria : <br/>
 **Then** the application should create a new account for the user.
 
 ### 3. Find Password
-As a user who has forgotten login information,
-I want to enter my email address and receive an authentication code to my email,
-so that I can reset my password by entering the code on the application's authentication screen.
+**As** a user who has forgotten login information,
+**I want** to enter my email address and receive an authentication code to my email,
+**so that** I can reset my password by entering the code on the application's authentication screen.
 
 User Acceptance Criteria : <br/>
 **Given** a user who has forgotten login information.  
@@ -389,9 +389,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 4. Single-Mode – Measuring Running Records
-As a user who wants to check running records like distance, time, and pace,
-I can set goals and start running in single mode,
-so that I can record and save my running data for future reference.
+**As** a user who wants to check running records like distance, time, and pace,
+**I can** set goals and start running in single mode,
+**so that** I can record and save my running data for future reference.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to check running records like distance, time, and pace.  
@@ -400,9 +400,9 @@ User Acceptance Criteria : <br/>
 **And** the running data should be saved for future reference.
 
 ### 5. Single-Mode - Missions
-As a user who wants to make running more engaging,
-I can set goals and start running in single mode, completing various missions provided by the application,
-so that I can enjoy a workout that involves more than just time and distance.
+**As** a user who wants to make running more engaging,
+**I can** set goals and start running in single mode, completing various missions provided by the application,
+**so that** I can enjoy a workout that involves more than just time and distance.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to make running more engaging.  
@@ -412,9 +412,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 6. Multi-Mode – Create Room
-As a user who wants to compete with others in running but can't find a suitable room,
-I can create a room by setting a group name, distance, start time, number of participants, tags, and more,
-so that I can create a virtual space where I can run the distance I want at the time I choose.
+**As** a user who wants to compete with others in running but can't find a suitable room,
+**I can** create a room by setting a group name, distance, start time, number of participants, tags, and more,
+**so that** I can create a virtual space where I can run the distance I want at the time I choose.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to compete with others in running but can't find a suitable room.  
@@ -423,9 +423,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 7. Multi-Mode – Room List
-As a user who wants to compete with others,
-I can search for rooms that match my criteria on the room list screen,
-so that I can join a race with other participants.
+**As** a user who wants to compete with others,
+**I can** search for rooms that match my criteria on the room list screen,
+**so that** I can join a race with other participants.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to compete with others.  
@@ -450,9 +450,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 9. Multi-Mode – Race Screen
-As a user participating in a running race,
-I can compete in real-time to reach the goal distance quickly while monitoring my distance and elapsed time,
-so that I can adjust my pace based on real-time information and motivate myself through competition.
+**As** a user participating in a running race,
+**I can** compete in real-time to reach the goal distance quickly while monitoring my distance and elapsed time,
+**so that** I can adjust my pace based on real-time information and motivate myself through competition.
 
 
 User Acceptance Criteria : <br/>
@@ -464,9 +464,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 10. Reward System
-As a user who needs extra motivation for exercise,
-I can earn experience points (exp) and badges by completing missions in single mode or competing with others in multi-mode,
-so that I can level up and feel a sense of achievement by collecting badges.
+**As** a user who needs extra motivation for exercise,
+**I can** earn experience points (exp) and badges by completing missions in single mode or competing with others in multi-mode,
+**so that** I can level up and feel a sense of achievement by collecting badges.
 
 User Acceptance Criteria : <br/>
 **Given** a user who needs extra motivation for exercise.  
@@ -476,9 +476,9 @@ User Acceptance Criteria : <br/>
 
 
 ### 11. History
-As a user who wants to review past running records,
-I can view my running records on the history page,
-so that I can see how my running performance has improved over time and track my consistency.
+***As*** a user who wants to review past running records,
+**I can** view my running records on the history page,
+**so that** I can see how my running performance has improved over time and track my consistency.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to review past running records.  
