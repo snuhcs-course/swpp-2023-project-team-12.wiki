@@ -15,7 +15,8 @@
 |Single-Mode Measuring Running Record|  O | O  |  O |
 |Single-Mode Missions|  X |  X | O  |
 |Multi-Mode Real-time Race|  X | O  |  O |
-|Reward System| O | O |  O |
+|Reward System - leveling| X | X |  O |
+|Reward System - badge| O | O |  O |
 
 
 
