@@ -133,7 +133,7 @@
 **Main Success Scenario**:
 1. User signs in to the application.
 2. User presses the single mode tab.
-3. User sets goals such as distance, time, and pace.
+3. System recommends goals such as distance, time, and pace.
 4. User starts running.
 5. Application measures and records running data (distance, time, pace).
 6. User finishes running.
@@ -166,7 +166,7 @@
 **Trigger**: User is prepared for a running session.
 
 **Main Success Scenario**:
-1. User checks their missions to complete during the run.
+1. User checks their missions for each running session.
 2. User starts running.
 3. Application tracks the progress of missions.
 4. Upon completion of a mission, when the user finishes the running session, they receive rewards or badges.
