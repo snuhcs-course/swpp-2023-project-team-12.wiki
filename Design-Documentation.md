@@ -60,23 +60,23 @@ We chose 8 user stories for acceptance test.
 
 ### 1) Single-Mode – Measuring Running Records
 **As** a user who wants to check running records like distance, time, and pace,
-**I can** set goals and start running in single mode,
+**I can** start running in single mode,
 **so that** I can record and save my running data for future reference.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to check running records like distance, time, and pace.  
-**When** the user sets goals and starts running in single mode.  
+**When** the user starts running in single mode.  
 **Then** the application should measure and record the running data, including distance, time, and pace.  
 **And** the running data should be saved for future reference.
 
 ### 2) Single-Mode - Missions
 **As** a user who wants to make running more engaging,
-**I can** set goals and start running in single mode, completing various missions provided by the application,
+**I can** read today's mission provided by the application and start running in single mode,
 **so that** I can enjoy a workout that involves more than just time and distance.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to make running more engaging.  
-**When** the user sets goals and starts running in single mode, completing various missions provided by the application.  
+**When** the user read goals and starts running in single mode, completing the mission provided by the application.  
 **Then** the user should be able to enjoy a workout that involves more than just time and distance.  
 **And** upon completing a mission, the user should receive rewards or badges.
 
