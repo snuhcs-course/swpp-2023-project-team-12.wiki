@@ -391,7 +391,7 @@ User Acceptance Criteria : <br/>
 
 ### 4. Single-Mode – Measuring Running Records
 **As** a user who wants to check running records like distance, time, and pace,
-**I can** set goals and start running in single mode,
+**I can** read today's goal and start running in single mode,
 **so that** I can record and save my running data for future reference.
 
 User Acceptance Criteria : <br/>
