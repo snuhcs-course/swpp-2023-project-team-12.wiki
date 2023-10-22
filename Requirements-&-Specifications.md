@@ -157,7 +157,7 @@
 
 **Level**: User
 
-**Precondition**: User has started a running session.
+**Precondition**: User has checked today's mission and started a running session.
 
 **Success End**: User successfully completes a mission during their run.
 
