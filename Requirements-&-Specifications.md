@@ -1,5 +1,5 @@
 ## Document Revision History
-[Requirements & Specifications - 2023/10/8, version 1.0]
+[Requirements & Specifications - 2023/10/22, version 1.1] - Mission updated
 ## Project Abstract
 &emsp;We are an application that motivates people who want to run in various ways, helping them lead healthier lives. Our main features include providing two modes (Single Mode, Multi-Mode) of running sessions. In Single Mode, users can track their running distance, pace, elapsed time, and more. Additionally, the application offers its own machine learned missions to provide motivation and add fun to running for those who need it or simply want to enjoy a more engaging experience. In Multi-Mode, users can remotely compete in running races with other application users. While their competitors may not be physically nearby, we create a virtual space that simulates the experience of running together, enhancing users' performance. Upon successful completion of their runs, we reward them with experience points (exp) to further motivate their journey to a healthier lifestyle.
 - Customer
