@@ -1,7 +1,7 @@
 ## Document Revision History
 [Requirements & Specifications - 2023/10/8, version 1.0]
 ## Project Abstract
-&emsp;We are an application that motivates people who want to run in various ways, helping them lead healthier lives. Our main features include providing two modes (Single Mode, Multi-Mode) of running sessions. In Single Mode, users can track their running distance, pace, elapsed time, and more. Additionally, the application offers its own missions to provide motivation and add fun to running for those who need it or simply want to enjoy a more engaging experience. In Multi-Mode, users can remotely compete in running races with other application users. While their competitors may not be physically nearby, we create a virtual space that simulates the experience of running together, enhancing users' performance. Upon successful completion of their runs, we reward them with experience points (exp) to further motivate their journey to a healthier lifestyle.
+&emsp;We are an application that motivates people who want to run in various ways, helping them lead healthier lives. Our main features include providing two modes (Single Mode, Multi-Mode) of running sessions. In Single Mode, users can track their running distance, pace, elapsed time, and more. Additionally, the application offers its own machine learned missions to provide motivation and add fun to running for those who need it or simply want to enjoy a more engaging experience. In Multi-Mode, users can remotely compete in running races with other application users. While their competitors may not be physically nearby, we create a virtual space that simulates the experience of running together, enhancing users' performance. Upon successful completion of their runs, we reward them with experience points (exp) to further motivate their journey to a healthier lifestyle.
 - Customer
 <br/>&emsp; - Everyone willing to run (with other people)
 <br/> &emsp; - People who need motivation for running 
@@ -402,12 +402,12 @@ User Acceptance Criteria : <br/>
 
 ### 5. Single-Mode - Missions
 **As** a user who wants to make running more engaging,
-**I can** set goals and start running in single mode, completing various missions provided by the application,
-**so that** I can enjoy a workout that involves more than just time and distance.
+**I can** read today's missions provided by the application, and start running in single mode
+**so that** I can enjoy a workout that involves more than just running.
 
 User Acceptance Criteria : <br/>
 **Given** a user who wants to make running more engaging.  
-**When** the user sets goals and starts running in single mode, completing various missions provided by the application.  
+**When** the user clicks single mode button and running to complete today's mission provided by the application.  
 **Then** the user should be able to enjoy a workout that involves more than just time and distance.  
 **And** upon completing a mission, the user should receive rewards or badges.
 
