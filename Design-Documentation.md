@@ -61,84 +61,84 @@ Every components, classes, and functions would be tested using following framewo
 We chose 8 user stories for user acceptance test. 
 
 ### 1) Single-Mode – Playing
-**As** a user who wants to check running records like distance, time, pace, and running course
-**I can** start running in single mode,
-**so that** I can check this time's running information.
+**As** a user who wants to check running records like distance, time, pace, and running course, <br/>
+**I can** start running in single mode, <br/>
+**so that** I can check this time's running information. <br/>
 
-User Acceptance Criteria : <br/>
-**Given** that user starts single mode with willing to check distance, time, pace, and running course,   
-**When** the user starts running in single mode -> either turn off phone screen, use another app, or keep on screen on -> comes back to our app,
-**Then** the application should have measured and recorded the running data including distance, time, pace, and running map (foreground & background), and show them in neat way to user.
+#### User Acceptance Criteria :
+**Given** that user starts single mode with willing to check distance, time, pace, and running course,   <br/>
+**When** the user starts running in single mode -> either turn off phone screen, use another app, or keep on screen on -> comes back to our app, <br/>
+**Then** the application should have measured and recorded the running data including distance, time, pace, and running map (foreground & background), and show them in neat way to user. <br/>
 
  
 ### 2) Single-Mode - Missions
-**As** a user who wants our app ML model to suggest most challenging and both affordable mission according to one's running history,
-**I can** read today's mission provided by the application and start running in single mode,
-**so that** I can enjoy a workout that improve running performance and get motivated.
+**As** a user who wants our app ML model to suggest most challenging and both affordable mission according to one's running history, <br/>
+**I can** read today's mission provided by the application and start running in single mode, <br/>
+**so that** I can enjoy a workout that improve running performance and get motivated. <br/>
 
-User Acceptance Criteria : <br/>
-**Given** one's running records and other people's running records
-**When** the user accepts mission suggested by our ML model,  
-**Then** the user must feel that suggested mission was reasonable (not overestimated nor underestimated)
+#### User Acceptance Criteria :
+**Given** one's running records and other people's running records <br/>
+**When** the user accepts mission suggested by our ML model, <br/>  
+**Then** the user must feel that suggested mission was reasonable (not overestimated nor underestimated). <br/>
 
 ### 3) Multi-Mode – Join existing group
-**As** a user who prefers competeting with others than running alone in single mode,
-**I can** search for rooms that match my criteria (goal distance, time, starting time, or number of participants) on the room list screen,
-**so that** I can join a race with other participants.
+**As** a user who prefers competeting with others than running alone in single mode, <br/>
+**I can** search for rooms that match my criteria (goal distance, time, starting time, or number of participants) on the room list screen, <br/>
+**so that** I can join a race with other participants. <br/>
 
-User Acceptance Criteria : <br/>
-**Given** list of existing multimode rooms,
-**When** the user select room that match their criteria on the room list screen, 
-**Then** the user should be able to join a race with other participants.
+#### User Acceptance Criteria :
+**Given** list of existing multimode rooms, <br/>
+**When** the user select room that match their criteria on the room list screen,<br/> 
+**Then** the user should be able to join a race with other participants.<br/>
 
 ### 4) Multi-Mode – Creating group
-**As** a user who wants to compete with others in running but can't find a suitable room,
-**I can** create a room by setting a group name, distance, start time, and number of participants,
-**so that** I can create a group and wait for running mates to join.
+**As** a user who wants to compete with others in running but can't find a suitable room, <br/>
+**I can** create a room by setting a group name, distance, start time, and number of participants, <br/>
+**so that** I can create a group and wait for running mates to join. <br/>
 
-User Acceptance Criteria : <br/>
-**Given** user's custom desire for group name, distance, start time, and limited number of participants,
-**When** the user decides to create new room,  
-**Then** the user should be able to create a group just as wanted, and wait until similar running mates to join.
+#### User Acceptance Criteria :
+**Given** user's custom desire for group name, distance, start time, and limited number of participants, <br/>
+**When** the user decides to create new room,   <br/>
+**Then** the user should be able to create a group just as wanted, and wait until similar running mates to join. <br/>
 
 ### 5) Multi-Mode – Waiting Screen
-**As** a user who has joined a room,
-**I can** get noticed few minutes before race starts or leave the room if I decide not to participate,
-**so that** I can further freely choose room to be joined, and may not miss running schedule of that room.
+**As** a user who has joined a room, <br/>
+**I can** get noticed few minutes before race starts or leave the room if I decide not to participate, <br/>
+**so that** I can further freely choose room to be joined, and may not miss running schedule of that room. <br/>
 
-User Acceptance Criteria : <br/>
-**Given** a user who has joined a room that matches their criteria, 
-**When** the user waits for the race to start both on foreground or background 
-**Then** the user should see the remaining time until the race begins, and get noticed few minutes before race starts,
-**And When** the user decides to leave room,  
-**Then** the user should be able to choose new room, and such user should disappear from other group member's waiting screen
+#### User Acceptance Criteria :
+**Given** a user who has joined a room that matches their criteria, <br/>
+**When** the user waits for the race to start both on foreground or background  <br/>
+**Then** the user should see the remaining time until the race begins, and get noticed few minutes before race starts,<br/>
+**And When** the user decides to leave room,  <br/>
+**Then** the user should be able to choose new room, and such user should disappear from other group member's waiting screen.<br/>
 
 ### 6) Multi-Mode – Race Screen
-**As** a user decided to play race with current running group,
-**I can** compete in real-time to reach the goal distance, while monitoring my distance and elapsed time, and other's distance and current race leaders,
-**so that** I can adjust my pace based on real-time information and motivate myself through competition.
+**As** a user decided to play race with current running group,<br/>
+**I can** compete in real-time to reach the goal distance, while monitoring my distance and elapsed time, and other's distance and current race leaders,<br/>
+**so that** I can adjust my pace based on real-time information and motivate myself through competition.<br/>
 
-User Acceptance Criteria : <br/>
-**Given** multiple users participating in a running race,  
-**When** they check multimode screen, weather after app running in foreground or background,
-**Then** the application should provide my running info, as well as real-time race info about others, such as distance covered and race leaders.  
+#### User Acceptance Criteria :
+**Given** multiple users participating in a running race,  <br/>
+**When** they check multimode screen, weather after app running in foreground or background,<br/>
+**Then** the application should provide my running info, as well as real-time race info about others, such as distance covered and race leaders.  <br/>
 
 ### 7) History
-**As** a user who wants to review brief summary of past running records including both singlemode and multimode,
-**I can** view my running records shown on neat calender on the history page,
-**so that** I can see how my running performance has improved over time and track my consistency.
+**As** a user who wants to review brief summary of past running records including both singlemode and multimode,<br/>
+**I can** view my running records shown on neat calender on the history page,<br/>
+**so that** I can see how my running performance has improved over time and track my consistency.<br/>
 
-User Acceptance Criteria : <br/>
-**Given** database containing all running records (each saved after a race) both of singlemode and multimode,
-**When** the user accesses the custom history page to review them,
-**Then** history page provides brief summary of running records such as distance, time, and burned calories, in some day in past or monthly sum of it.
+#### User Acceptance Criteria :
+**Given** database containing all running records (each saved after a race) both of singlemode and multimode,<br/>
+**When** the user accesses the custom history page to review them,<br/>
+**Then** history page provides brief summary of running records such as distance, time, and burned calories, in some day in past or monthly sum of it.<br/>
 
 ### 8) Reward System
-**As** a user who needs extra motivation to continuously exercise,
-**I can** earn experience points (exp) to level up, or gain badges by meating some goal criteria while using our app (such as winning multimode race several times),
-**so that** user can get some extra motivation by feeling more achievements.
+**As** a user who needs extra motivation to continuously exercise,<br/>
+**I can** earn experience points (exp) to level up, or gain badges by meating some goal criteria while using our app (such as winning multimode race several times),<br/>
+**so that** user can get some extra motivation by feeling more achievements.<br/>
 
-User Acceptance Criteria : <br/>
-**Given** undermotivated user,
-**When** user successes some desirable goal, completes missions in single mode or competes with others in multi-mode, 
-**Then** the user should earn experience points (exp) for leveling up or COOL badges which can lead them to continuously participate
+#### User Acceptance Criteria :
+**Given** undermotivated user,<br/>
+**When** user successes some desirable goal, completes missions in single mode or competes with others in multi-mode, <br/>
+**Then** the user should earn experience points (exp) for leveling up or COOL badges which can lead them to continuously participate<br/>
