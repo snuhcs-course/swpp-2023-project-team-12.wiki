@@ -56,9 +56,9 @@ Every components, classes, and functions would be tested using following framewo
 - Django
   - python unit test
 
-### 2. Acceptance Testing
+### 2. User Stories & User Acceptance Testing
 
-We chose 8 user stories for acceptance test. 
+We chose 8 user stories for user acceptance test. 
 
 ### 1) Single-Mode – Playing
 **As** a user who wants to check running records like distance, time, pace, and running course
