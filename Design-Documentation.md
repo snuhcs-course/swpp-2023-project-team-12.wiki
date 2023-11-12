@@ -1,4 +1,5 @@
 ## Document Revision History
+[Design Documentation - 2023/11/12, version 1.2] : User Story Updated <br/>
 [Design Documentation - 2023/10/22, version 1.1] : Mission Updated <br/>
 [Design Documentation - 2023/10/8, version 1.0]
 ## System Design
