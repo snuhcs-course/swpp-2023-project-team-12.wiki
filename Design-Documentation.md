@@ -124,7 +124,7 @@ As a user who wants to run with others, I can enter an existing multi-mode room.
 6. The app should ensure that the real-time updates are accurate and timely, enhancing the competitive and communal aspect of the run.
 
 
-### 4) badge, leveling
+### 5) badge, leveling
 As a user who needs extra motivation to continuously exercise, I can earn experience points (exp) to level up, or gain badges by meating some goal criteria while using our app (such as winning multimode race for preset number of times), so that user can get some extra motivation by feeling more achievements.
 
 #### User Acceptance Criteria :
