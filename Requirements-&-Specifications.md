@@ -1,4 +1,5 @@
 ## Document Revision History
+[Design Documentation - 2023/12/03 version 1.2] : User story updated and minor chagne <br/>
 [Design Documentation - 2023/10/22, version 1.1] : Mission Updated <br/>
 [Design Documentation - 2023/10/8, version 1.0]
 ## Project Abstract
@@ -354,143 +355,120 @@
 
 ## Functional Requirements - User Stories
 
-### 1. Sign In
-**As** a user with an account,
-**I can** submit my email and password to authenticate myself,
-**so that** I can retrieve my application usage records from the database.
+### 1) LogIn and SignUp
+As a new user, I want to create my account and login so that I can use the app. The system should authenticate my id and password. As a user, I also want to find my id and password using my email address. Additionally, I want to change my password whenever I want.
 
-User Acceptance Criteria : **Given** a user with an account.  
-**When** the user submits their email and password to authenticate themselves.  
-**Then** the system should verify the provided credentials.  
-**And** if the credentials are valid, the user should gain access to their account.  
-**And** the user should be able to retrieve their application usage records from the database.
+#### User Acceptance Criteria :
+**Given** I am a new or existing user of the Runus app,  
+**When** I interact with the account creation, login, and password management features,  
+**Then** the following criteria should be met:
 
+1. As a new user, I can create an account by providing a unique username, email address, and setting a password.
+2. Upon successful account creation, I receive a confirmation message.
+3. As a registered user, I can log in by authenticating my username and password.
+4. If I enter incorrect login credentials, I receive an error message.
+5. If I forget my password, I can request a reset through a 'Forgot Password' feature using my email address.
+6. I can successfully reset my password using the instructions received via email.
+7. If I forget my username or password, I can use my email for account recovery, receiving my username and a password reset.
+8. I receive clear notifications or messages confirming successful actions like account creation, logging in, password resetting.
 
-
-### 2. Sign Up
-**As** a user without an account,
-**I want** to input my email, password, height, weight, gender, and more,
-**so that** the application can create a new account for me after confirming ownership of the provided email.
-
-User Acceptance Criteria : <br/>
-**Given** a user without an account.  
-**When** the user inputs their email, password, height, weight, gender, and more.  
-**And** the application confirms ownership of the provided email.  
-**Then** the application should create a new account for the user.
-
-### 3. Find Password
-**As** a user who has forgotten login information,
-**I want** to enter my email address and receive an authentication code to my email,
-**so that** I can reset my password by entering the code on the application's authentication screen.
-
-User Acceptance Criteria : <br/>
-**Given** a user who has forgotten login information.  
-**When** the user enters their email address.  
-**Then** the system should send an authentication code to the user's email.  
-**And** the user should be able to reset their password by entering the code on the application's authentication screen.
+### 2) singlemode-custom mode
+As a user seeking to enhance my solo running experience by setting personalized goals beyond just time and distance, I can utilize the Single Mode's Custom Mode in RunUs. Within the Custom Mode, I can input specific distance and time targets, allowing me to track my progress in real-time during the run, including pace, distance, and time. Upon completion, I can review my final performance metrics. Additionally, the RunUs application incorporates an experience points system, providing an opportunity for leveling up based on achievements in each run. After finishing a run, I can check my gained experience points on the My Page section.
 
 
-### 4. Single-Mode – Measuring Running Records
-**As** a user who wants to check running records like distance, time, and pace,
-**I can** start running in single mode,
-**so that** I can record and save my running data for future reference.
+#### User Acceptance Criteria :
+**Given** I am a user seeking to enhance my solo running experience,  
+**When** I interact with the Single Mode's Custom Mode in RunUs,  
+**Then** the following criteria should be met:
 
-User Acceptance Criteria : <br/>
-**Given** a user who wants to check running records like distance, time, and pace.  
-**When** the user starts running in single mode.  
-**Then** the application should measure and record the running data, including distance, time, and pace.  
-**And** the running data should be saved for future reference.
-
-### 5. Single-Mode - Missions
-**As** a user who wants to make running more engaging,
-**I can** read today's mission provided by the application and start running in single mode,
-**so that** I can enjoy a workout that involves more than just time and distance.
-
-User Acceptance Criteria : <br/>
-**Given** a user who wants to make running more engaging.  
-**When** the user read goals and starts running in single mode, completing the mission provided by the application.  
-**Then** the user should be able to enjoy a workout that involves more than just time and distance.  
-**And** upon completing a mission, the user should receive rewards or badges.
+1. In the Custom Mode, I can set personalized goals including specific distance and time targets.
+2. During my run, the app should provide real-time tracking of my progress, including pace, distance, and time.
+3. Upon completing a run, I can review my final performance metrics within the app.
+4. The RunUs app incorporates an experience points (XP) system that rewards me for achievements during each run.
+5. After finishing a run, I should be able to check the experience points I have gained in the 'My Page' section.
+6. The app should provide a system of leveling up, where my achievements in runs contribute to my overall progress.
 
 
+### 3) singlemode-mission
+As a user looking to make running more engaging, I'd like to receive missions in Single Mode, recommended by RunUs's mission recommendation model. These missions would change each time based on my records, allowing me to enjoy workouts that involve more than just time and distance
 
-### 6. Multi-Mode – Create Room
-**As** a user who wants to compete with others in running but can't find a suitable room,
-**I can** create a room by setting a group name, distance, start time, number of participants, tags, and more,
-**so that** I can create a virtual space where I can run the distance I want at the time I choose.
+#### User Acceptance Criteria :
+**Given** I am a user looking to make my running experience more engaging,  
+**When** I use the Single Mode in RunUs,  
+**Then** the following criteria should be met:
 
-User Acceptance Criteria : <br/>
-**Given** a user who wants to compete with others in running but can't find a suitable room.  
-**When** the user creates a room by setting a group name, distance, start time, number of participants, tags, and more.  
-**Then** the user should be able to create a virtual space where they can run the desired distance at the chosen time.
+1. The RunUs app should offer me missions in Single Mode, which are recommended by its mission recommendation model.
+2. These missions should be dynamic and change each time I use the app, based on my previous running records.
+3. The missions provided should offer varied workout experiences, focusing on aspects beyond just time and distance.
+4. The app should be able to tailor these missions to suit my fitness level and running history, ensuring they are both challenging and achievable.
 
+### 4) multimode
+As a user who wants to run with others, I can enter an existing multi-mode room. The game will start when the designated start time is reached. During the game, I can receive real-time updates on other participants' records and rankings, and check the results at the end of the game
 
-### 7. Multi-Mode – Room List
-**As** a user who wants to compete with others,
-**I can** search for rooms that match my criteria on the room list screen,
-**so that** I can join a race with other participants.
+#### User Acceptance Criteria :
+**Given** I am a user who wants to run with others,  
+**When** I interact with the multi-mode feature in RunUs,  
+**Then** the following criteria should be met:
 
-User Acceptance Criteria : <br/>
-**Given** a user who wants to compete with others.  
-**When** the user searches for rooms that match their criteria on the room list screen.  
-**Then** the user should be able to view a list of rooms that meet their criteria.  
-**And** the user should be able to join a race with other participants.
-
-
-### 8. Multi-Mode – Waiting Screen
-As a user who has joined a room that matches my criteria,
-I can wait until the race starts and leave the room if I decide not to participate,
-so that I can see the remaining time until the race begins and who else is participating.
-
-
-User Acceptance Criteria : <br/>
-**Given** a user who has joined a room that matches their criteria.  
-**When** the user waits for the race to start.  
-**Then** the user should see the remaining time until the race begins.  
-**And** the user should be able to leave the room if they decide not to participate.  
-**And** the user should be able to view a list of other participants.
+1. I can easily enter an existing multi-mode room in the RunUs app.
+2. The run or game in the multi-mode room starts automatically at the designated start time.
+3. During the game, I should receive real-time updates on the records and rankings of other participants.
+4. The app should provide a user-friendly interface for viewing these real-time updates.
+5. At the end of the game, I can check the final results, including my own performance and the rankings of top3 participants.
+6. The app should ensure that the real-time updates are accurate and timely, enhancing the competitive and communal aspect of the run.
 
 
+### 5) badge, leveling
+As a user who needs extra motivation to continuously exercise, I can earn experience points (exp) to level up, or gain badges by meating some goal criteria while using our app (such as winning multimode race for preset number of times), so that user can get some extra motivation by feeling more achievements.
 
-### 9. Multi-Mode – Race Screen
-**As** a user participating in a running race,
-**I can** compete in real-time to reach the goal distance quickly while monitoring my distance and elapsed time,
-**so that** I can adjust my pace based on real-time information and motivate myself through competition.
+#### User Acceptance Criteria :
+**Given** I am a user needing extra motivation to continuously exercise,  
+**When** I use the RunUs app for my workouts,  
+**Then** the following criteria should be met:
 
-
-User Acceptance Criteria : <br/>
-**Given** a user participating in a running race.  
-**When** the user competes in real-time to reach the goal distance quickly.  
-**Then** the application should provide real-time data such as distance covered, elapsed time, and rankings.  
-**And** the user should be able to adjust their pace based on real-time information.
-
-
-
-### 10. Reward System
-**As** a user who needs extra motivation for exercise,
-**I can** earn experience points (exp) and badges by completing missions in single mode or competing with others in multi-mode,
-**so that** I can level up and feel a sense of achievement by collecting badges.
-
-User Acceptance Criteria : <br/>
-**Given** a user who needs extra motivation for exercise.  
-**When** the user completes missions in single mode or competes with others in multi-mode.  
-**Then** the user should earn experience points (exp) and badges.  
-**And** the user should be able to level up and collect badges, providing a sense of achievement.
-
-
-### 11. History
-***As*** a user who wants to review past running records,
-**I can** view my running records on the history page,
-**so that** I can see how my running performance has improved over time and track my consistency.
-
-User Acceptance Criteria : <br/>
-**Given** a user who wants to review past running records.  
-**When** the user accesses the history page.  
-**Then** the user should be able to view their running records.  
-**And** the user should see how their running performance has improved over time and track their consistency.
+1. I can earn experience points (EXP) for various running and achievements within the app, contributing to my overall level-up process.
+2. I can gain badges by meeting certain goal criteria, which could include winning a multi-mode race a preset number of times or achieving specific fitness milestones.
+3. The criteria for earning badges should be challenging yet achievable, encouraging continuous effort and improvement.
+4. Each badge should have a unique design and significance, making them desirable and a symbol of achievement.
+5. The app should provide a section where I can view my accumulated experience points, current level, and the badges I have earned.
+6. The level-up system and badges should serve as motivational tools, offering tangible rewards and recognition for my efforts and achievements in exercising.
 
 ## Non-functional Requirements
-Details will be provided later
+
+### 1. Performance
+- The app should have minimal load times, ensuring a seamless user experience.
+- Real-time features, like updates in Multi-Mode races, should be updated without noticeable delays.
+
+### 2. Scalability
+- The system must be scalable to handle an increasing number of users and simultaneous multiplayer sessions.
+
+### 3. Reliability
+- The application should maintain high uptime, with minimal outages or disruptions.
+- Running data and user progress should be accurately tracked and stored without loss.
+
+### 4. Security
+- User data, including login credentials and personal running records, must be securely stored.
+- The system should implement robust authentication mechanisms to prevent unauthorized access.
+
+### 5. Usability
+- The application should have an intuitive and user-friendly interface suitable for all user groups.
+- Accessibility features should be included to cater to users with different abilities.
+
+### 6. Compatibility
+- The app should be compatible across various android devices and operating systems.
+- It should function well with different GPS models for accurate tracking.
+
+### 7. Privacy
+- User privacy must be respected and protected, with clear policies on how user data is used and shared.
+
+### 8. Maintainability
+- The system should be easy to maintain and update, allowing for regular enhancements and bug fixes.
+
+### 9. Environmental Sustainability
+- Efforts should be made to minimize the environmental impact of the app's operation, including efficient use of resources and data.
+
+These non-functional requirements ensure that the app not only meets the functional needs but also provides a reliable, secure, and enjoyable experience for its users.
+
 
 ## User Interface Requirements
 ### All Screens with arrows
