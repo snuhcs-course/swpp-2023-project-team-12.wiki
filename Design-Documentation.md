@@ -1,4 +1,5 @@
 ## Document Revision History
+[Design Documentation - 2023/12/3, version 1.3] : User Story Updated and minor change <br/>
 [Design Documentation - 2023/11/12, version 1.2] : User Story Updated <br/>
 [Design Documentation - 2023/10/22, version 1.1] : Mission Updated <br/>
 [Design Documentation - 2023/10/8, version 1.0]
@@ -8,7 +9,7 @@
 
 <img src="./docs/images/System Architecture.png">
 
-Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model bding MySQL, and our server will be deployed using AWS.
+Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model biding MySQL, and our server will be deployed using AWS.
 
 Furthermore, one of the most crucial aspects we need to implement in creating our application is real-time tracking of the user's location and determining whether the user is actually running or using another mode of transportation. To achieve this, we intend to utilize the Google Maps API and the Activity Transition API. By leveraging these tools, we anticipate that we will be able to provide users with more accurate information.
 
@@ -36,18 +37,18 @@ Details will be provided later
 |users|  api/sign_up | x | create new user | x  |   x|
 ||  api/sign_in |  x | sign in | x  | x  |
 ||  api/sign_out | sign out |  x | x  | x  |
+||  api/find_id | x |  find_id | x  | x  |
+||  api/reset_password | x |  reset_password | x  | x  |
 ||  api/user | get user info | x  |  patch user info | x  |
 |history|  api/user/history | get user history | save user history |  x | x  |
 || api/user/badges | get badges of a user | save new badge of a user | x  | x |
-|missions| api/mission | get mission | x  |  x | x  |
-
-
 
 ## Testing Plan
 
 ### 1. Unit Testing & Integration Testing
 
-Every components, classes, and functions would be tested using following frameworks and libraries. Our aim is to maintain the coverage over 90%.
+Every components, classes, and functions would be tested using following frameworks and libraries. </p>
+Main business logics and complicated logics are implemented in Django view and serializers. So, Our aim is to maintain the Django coverage over 90%. And Android's testing goal is to do as much as we can cover.
 
 - Android Studio
   - Unit test : Junit
@@ -58,87 +59,82 @@ Every components, classes, and functions would be tested using following framewo
 
 ### 2. User Stories & User Acceptance Testing
 
-We chose 8 user stories for user acceptance test. 
+We chose 5 user stories for user acceptance test. 
 
-### 1) Single-Mode – Playing
-**As** a user who wants to check running records like distance, time, pace, and running course, <br/>
-**I can** start running in single mode, <br/>
-**so that** I can check this time's running information. <br/>
+### 1) LogIn and SignUp
+As a new user, I want to create my account and login so that I can use the app. The system should authenticate my id and password. As a user, I also want to find my id and password using my email address. Additionally, I want to change my password whenever I want.
 
 #### User Acceptance Criteria :
-**Given** that user starts single mode with willing to check distance, time, pace, and running course,   <br/>
-**When** the user starts running in single mode -> either turn off phone screen, use another app, or keep on screen on -> comes back to our app, <br/>
-**Then** the application should have measured and recorded the running data including distance, time, pace, and running map (foreground & background), and show them in neat way to user. <br/>
+**Given** I am a new or existing user of the Runus app,  
+**When** I interact with the account creation, login, and password management features,  
+**Then** the following criteria should be met:
 
- 
-### 2) Single-Mode - Missions
-**As** a user who wants our app ML model to suggest most challenging and both affordable mission according to one's running history, <br/>
-**I can** read today's mission provided by the application and start running in single mode, <br/>
-**so that** I can enjoy a workout that improve running performance and get motivated. <br/>
+1. As a new user, I can create an account by providing a unique username, email address, and setting a password.
+2. Upon successful account creation, I receive a confirmation message.
+3. As a registered user, I can log in by authenticating my username and password.
+4. If I enter incorrect login credentials, I receive an error message.
+5. If I forget my password, I can request a reset through a 'Forgot Password' feature using my email address.
+6. I can successfully reset my password using the instructions received via email.
+7. If I forget my username or password, I can use my email for account recovery, receiving my username and a password reset.
+8. I receive clear notifications or messages confirming successful actions like account creation, logging in, password resetting.
 
-#### User Acceptance Criteria :
-**Given** one's running records and other people's running records <br/>
-**When** the user accepts mission suggested by our ML model, <br/>  
-**Then** the user must feel that suggested mission was reasonable (not overestimated nor underestimated). <br/>
+### 2) singlemode-custom mode
+As a user seeking to enhance my solo running experience by setting personalized goals beyond just time and distance, I can utilize the Single Mode's Custom Mode in RunUs. Within the Custom Mode, I can input specific distance and time targets, allowing me to track my progress in real-time during the run, including pace, distance, and time. Upon completion, I can review my final performance metrics. Additionally, the RunUs application incorporates an experience points system, providing an opportunity for leveling up based on achievements in each run. After finishing a run, I can check my gained experience points on the My Page section.
 
-### 3) Multi-Mode – Join existing group
-**As** a user who prefers competeting with others than running alone in single mode, <br/>
-**I can** search for rooms that match my criteria (goal distance, time, starting time, or number of participants) on the room list screen, <br/>
-**so that** I can join a race with other participants. <br/>
 
 #### User Acceptance Criteria :
-**Given** list of existing multimode rooms, <br/>
-**When** the user select room that match their criteria on the room list screen,<br/> 
-**Then** the user should be able to join a race with other participants.<br/>
+**Given** I am a user seeking to enhance my solo running experience,  
+**When** I interact with the Single Mode's Custom Mode in RunUs,  
+**Then** the following criteria should be met:
 
-### 4) Multi-Mode – Creating group
-**As** a user who wants to compete with others in running but can't find a suitable room, <br/>
-**I can** create a room by setting a group name, distance, start time, and number of participants, <br/>
-**so that** I can create a group and wait for running mates to join. <br/>
+1. In the Custom Mode, I can set personalized goals including specific distance and time targets.
+2. During my run, the app should provide real-time tracking of my progress, including pace, distance, and time.
+3. Upon completing a run, I can review my final performance metrics within the app.
+4. The RunUs app incorporates an experience points (XP) system that rewards me for achievements during each run.
+5. After finishing a run, I should be able to check the experience points I have gained in the 'My Page' section.
+6. The app should provide a system of leveling up, where my achievements in runs contribute to my overall progress.
 
-#### User Acceptance Criteria :
-**Given** user's custom desire for group name, distance, start time, and limited number of participants, <br/>
-**When** the user decides to create new room,   <br/>
-**Then** the user should be able to create a group just as wanted, and wait until similar running mates to join. <br/>
 
-### 5) Multi-Mode – Waiting Screen
-**As** a user who has joined a room, <br/>
-**I can** get noticed few minutes before race starts or leave the room if I decide not to participate, <br/>
-**so that** I can further freely choose room to be joined, and may not miss running schedule of that room. <br/>
+### 3) singlemode-mission
+As a user looking to make running more engaging, I'd like to receive missions in Single Mode, recommended by RunUs's mission recommendation model. These missions would change each time based on my records, allowing me to enjoy workouts that involve more than just time and distance
 
 #### User Acceptance Criteria :
-**Given** a user who has joined a room that matches their criteria, <br/>
-**When** the user waits for the race to start both on foreground or background  <br/>
-**Then** the user should see the remaining time until the race begins, and get noticed few minutes before race starts,<br/>
-**And When** the user decides to leave room,  <br/>
-**Then** the user should be able to choose new room, and such user should disappear from other group member's waiting screen.<br/>
+**Given** I am a user looking to make my running experience more engaging,  
+**When** I use the Single Mode in RunUs,  
+**Then** the following criteria should be met:
 
-### 6) Multi-Mode – Race Screen
-**As** a user decided to play race with current running group,<br/>
-**I can** compete in real-time to reach the goal distance, while monitoring my distance and elapsed time, and other's distance and current race leaders,<br/>
-**so that** I can adjust my pace based on real-time information and motivate myself through competition.<br/>
+1. The RunUs app should offer me missions in Single Mode, which are recommended by its mission recommendation model.
+2. These missions should be dynamic and change each time I use the app, based on my previous running records.
+3. The missions provided should offer varied workout experiences, focusing on aspects beyond just time and distance.
+4. The app should be able to tailor these missions to suit my fitness level and running history, ensuring they are both challenging and achievable.
 
-#### User Acceptance Criteria :
-**Given** multiple users participating in a running race,  <br/>
-**When** they check multimode screen, weather after app running in foreground or background,<br/>
-**Then** the application should provide my running info, as well as real-time race info about others, such as distance covered and race leaders.  <br/>
-
-### 7) History
-**As** a user who wants to review brief summary of past running records including both singlemode and multimode,<br/>
-**I can** view my running records shown on neat calender on the history page,<br/>
-**so that** I can see how my running performance has improved over time and track my consistency.<br/>
+### 4) multimode
+As a user who wants to run with others, I can enter an existing multi-mode room. The game will start when the designated start time is reached. During the game, I can receive real-time updates on other participants' records and rankings, and check the results at the end of the game
 
 #### User Acceptance Criteria :
-**Given** database containing all running records (each saved after a race) both of singlemode and multimode,<br/>
-**When** the user accesses the custom history page to review them,<br/>
-**Then** history page provides brief summary of running records such as distance, time, and burned calories, in some day in past or monthly sum of it.<br/>
+**Given** I am a user who wants to run with others,  
+**When** I interact with the multi-mode feature in RunUs,  
+**Then** the following criteria should be met:
 
-### 8) Reward System
-**As** a user who needs extra motivation to continuously exercise,<br/>
-**I can** earn experience points (exp) to level up, or gain badges by meating some goal criteria while using our app (such as winning multimode race several times),<br/>
-**so that** user can get some extra motivation by feeling more achievements.<br/>
+1. I can easily enter an existing multi-mode room in the RunUs app.
+2. The run or game in the multi-mode room starts automatically at the designated start time.
+3. During the game, I should receive real-time updates on the records and rankings of other participants.
+4. The app should provide a user-friendly interface for viewing these real-time updates.
+5. At the end of the game, I can check the final results, including my own performance and the rankings of top3 participants.
+6. The app should ensure that the real-time updates are accurate and timely, enhancing the competitive and communal aspect of the run.
+
+
+### 4) badge, leveling
+As a user who needs extra motivation to continuously exercise, I can earn experience points (exp) to level up, or gain badges by meating some goal criteria while using our app (such as winning multimode race for preset number of times), so that user can get some extra motivation by feeling more achievements.
 
 #### User Acceptance Criteria :
-**Given** undermotivated user,<br/>
-**When** user successes some desirable goal, completes missions in single mode or competes with others in multi-mode, <br/>
-**Then** the user should earn experience points (exp) for leveling up or COOL badges which can lead them to continuously participate<br/>
+**Given** I am a user needing extra motivation to continuously exercise,  
+**When** I use the RunUs app for my workouts,  
+**Then** the following criteria should be met:
+
+1. I can earn experience points (EXP) for various running and achievements within the app, contributing to my overall level-up process.
+2. I can gain badges by meeting certain goal criteria, which could include winning a multi-mode race a preset number of times or achieving specific fitness milestones.
+3. The criteria for earning badges should be challenging yet achievable, encouraging continuous effort and improvement.
+4. Each badge should have a unique design and significance, making them desirable and a symbol of achievement.
+5. The app should provide a section where I can view my accumulated experience points, current level, and the badges I have earned.
+6. The level-up system and badges should serve as motivational tools, offering tangible rewards and recognition for my efforts and achievements in exercising.
