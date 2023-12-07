@@ -1,13 +1,14 @@
 ## Document Revision History
-[Design Documentation - 2023/12/03 version 1.2] : User story updated and minor chagne <br/>
-[Design Documentation - 2023/10/22, version 1.1] : Mission Updated <br/>
-[Design Documentation - 2023/10/8, version 1.0]
+[Requirement & Specification - 2023/12/07 version 1.3] : update before submission - make docu up to date, fix typo and replace app UI picture<br/> 
+[Requirement & Specification - 2023/12/03 version 1.2] : User story updated and minor chagne <br/>
+[Requirement & Specification - 2023/10/22, version 1.1] : Mission Updated <br/>
+[Requirement & Specification - 2023/10/8, version 1.0]
 ## Project Abstract
-&emsp;We are an application that motivates people who want to run in various ways, helping them lead healthier lives. Our main features include providing two modes (Single Mode, Multi-Mode) of running sessions. In Single Mode, users can track their running distance, pace, elapsed time, and more. Additionally, the application offers its own machine learned missions to provide motivation and add fun to running for those who need it or simply want to enjoy a more engaging experience. In Multi-Mode, users can remotely compete in running races with other application users. While their competitors may not be physically nearby, we create a virtual space that simulates the experience of running together, enhancing users' performance. Upon successful completion of their runs, we reward them with experience points (exp) to further motivate their journey to a healthier lifestyle.
+&emsp;It is an application that motivates people who want to run in various ways, helping them lead healthier lives. Our main features include two modes (Single Mode, Multi Mode) of running sessions. In Single Mode, users can track their running distance, pace, elapsed time, and more. Additionally, the application offers its own machine learned missions to provide motivation and add fun to running for those who need it or simply want to enjoy a more engaging experience. In Multi-Mode, users can remotely compete in running races with other users in real time. While their competitors may not be physically nearby, we create a virtual space that simulates the experience of running together, enhancing users' performance. Upon successful completion of their runs, It provides them with experience points (exp), badge and history to further motivate their journey to a healthier lifestyle.
 - Customer
-<br/>&emsp; - Everyone willing to run (with other people)
+<br/> &emsp; - Everyone willing to run especially with other people
 <br/> &emsp; - People who need motivation for running 
-<br/> &emsp; - People who want to show of their records
+<br/> &emsp; - People who want to show off their records
 <br/> &emsp; - People who want to build daily running routine
 
 ## Competitive Landscape
@@ -33,21 +34,21 @@
 
 **Level**: User
 
-**Precondition**: User has an existing account.
+**Precondition**: User has an existing and valid account.
 
 **Success End**: User successfully signs in and gains access to their account.
 
-**Failure End**: User fails to sign in and does not gain access.
+**Failure End**: User fails to sign in and does not gain access to any account.
 
 **Trigger**: User initiates the sign-in process.
 
 **Main Success Scenario**:
-1. User provides their email and password.
+1. User provides their ID and password.
 2. System verifies the provided credentials.
-3. If the credentials are valid, the user gains access to their account.
+3. If given credentials are valid, the user gains access to their account.
 
 **Extensions (Error Scenarios)**:
-- If the provided email or password is incorrect, the system displays an error message.
+- If the provided ID or password is incorrect, the system displays an error message.
 
 **Variations (Alternative Scenarios)**:
 - None.
@@ -56,7 +57,7 @@
 
 **Goal**: Create a new user account.
 
-**Primary Actor**: User without an account.
+**Primary Actor**: User who are willing to create an account.
 
 **Scope**: RunUs registration system.
 
@@ -76,36 +77,38 @@
 3. If the information is valid, the system creates a new user account.
 
 **Extensions (Error Scenarios)**:
-- If the provided email is already registered, the system informs the user to choose a different email.
+- If the provided ID is already registered, the system informs the user to choose a different email.
 - If any required information is missing or invalid, the system prompts the user to correct it.
 
 **Variations (Alternative Scenarios)**:
 - None.
 
-### 3. Find Password
+### 3. Reset Password & Find Id
 
-**Goal**: Reset the user's password.
+**Goal**: Reset the user's password and Find Id.
 
-**Primary Actor**: User who has forgotten login information.
+**Primary Actor**: an User who has forgotten his account information.
 
 **Scope**: RunUs authentication system.
 
 **Level**: User
 
-**Precondition**: User has forgotten their sign-in information.
+**Precondition**: User has forgotten his account information.
 
-**Success End**: User successfully resets their password.
+**Success End**: User successfully resets his password and finds Id.
 
-**Failure End**: User is unable to reset their password.
+**Failure End**: User is unable to reset his password.
 
 **Trigger**: User initiates the password recovery process.
 
 **Main Success Scenario**:
-1. User provides their registered email address.
+1. User provides his registered email address.
 2. System verifies the email address.
 3. If the email address is valid, the system sends an authentication code to the user's email.
 4. User receives the code and enters it on the application's authentication screen.
 5. If the code is correct, the user is allowed to reset their password.
+6. User also provides his email address to find ID.
+7. If the email address exists in DB, the system sends an email to user's email that includes ID information.
 
 **Extensions (Error Scenarios)**:
 - If the provided email address is not registered, the system informs the user to provide a valid email.
@@ -139,12 +142,11 @@
 4. User starts running.
 5. Application measures and records running data (distance, time, pace).
 6. User finishes running.
-7. Running data is saved in the user's profile for future reference.
+7. Running data is saved in the user's profile for future reference and check it in history page.
 
 **Extensions (Error Scenarios)**:
-1. If the GPS signal is lost during the run, the application informs the user and attempts to reestablish the signal.
-2. If the user pauses or stops the run, the application provides options to resume or end the session.
-3. In the event that the application determines that the user is using a different mode of transportation instead of running, it can pause the tracking of the running record.
+1. If the user press stop button of the run, the application provides options to resume or end the session.
+3. In the event that the application determines that the user is using a different kind of transportation instead of running includes car, bus or something, it can pause the tracking of the running record.
 
 **Variations (Alternative Scenarios)**:
 - None.
@@ -161,9 +163,9 @@
 
 **Precondition**: User has checked today's mission and started a running session.
 
-**Success End**: User successfully completes a mission during their run.
+**Success End**: User successfully completes or fails a mission during their run.
 
-**Failure End**: User does not complete the mission.
+**Failure End**: The mission that shoud provided for user is not shown.
 
 **Trigger**: User is prepared for a running session.
 
@@ -171,10 +173,10 @@
 1. User checks their missions for each running session.
 2. User starts running.
 3. Application tracks the progress of missions.
-4. Upon completion of a mission, when the user finishes the running session, they receive rewards or badges.
+4. Upon completion or faliure of a mission, when the user finishes the running session, he can get other mission according to his records.
 
 **Extensions (Error Scenarios)**:
-1. If the user fails to complete a mission during the running session, they cannot earn exp from completing the mission.
+- None
 
 **Variations (Alternative Scenarios)**:
 - None.
@@ -198,7 +200,7 @@
 **Trigger**: User initiates the room creation process.
 
 **Main Success Scenario**:
-1. User sets parameters such as group name, distance, start time, number of participants, tags, etc.
+1. User sets parameters such as group name, distance, start time, number of participants, etc.
 2. Application validates the information.
 3. If the information is valid, the user successfully creates a running room.
 
@@ -222,13 +224,13 @@
 
 **Success End**: User successfully finds and joins a running room.
 
-**Failure End**: User is unable to find or join a room.
+**Failure End**: User is unable to find or join a room even though rooms exist.
 
 **Trigger**: User initiates the search for running rooms.
 
 **Main Success Scenario**:
-1. User sets criteria for finding a running room.
-2. Application displays a list of rooms matching the criteria.
+1. User go to multi mode tab.
+2. Application displays a list of rooms existed at that time.
 3. User selects a room and joins it.
 
 **Extensions (Error Scenarios)**:
@@ -257,8 +259,8 @@
 
 **Main Success Scenario**:
 1. User enters the room and is directed to the waiting screen.
-2. User views information about the room, including the remaining time until the race starts and a list of participants.
-3. User can choose to leave the room if they decide not to participate.
+2. User can see information about the room, including the remained time until the race starts and a list of participants.
+3. User can determine whether to leave or not the room depending on their decision.
 
 **Extensions (Error Scenarios)**:
 - If the user experiences technical issues with the waiting screen, they may choose to exit the room.
@@ -276,22 +278,22 @@
 
 **Level**: User.
 
-**Precondition**: Race with such conditions has started.
+**Precondition**: Race with pre-determined conditions has started.
 
 **Success End**: User successfully competes in the race, reaching the goal distance.
 
-**Failure End**: User is unable to complete the race or decides to exit.
+**Failure End**: User is unable to complete the race or race information is not rendered during race.
 
-**Trigger**: User starts a running race.
+**Trigger**: User starts a multi mode running race.
 
 **Main Success Scenario**:
-1. User competes in real-time to reach the goal distance quickly.
+1. User competes with other runners in real-time
 2. Application provides real-time data such as distance covered, elapsed time, and rankings.
 3. User adjusts their pace based on real-time information.
 
 **Extensions (Error Scenarios)**:
 - If the user decides to exit the race before completion, they may do so.
-- In the event that the application determines that the user is using a different mode of transportation instead of running, it can pause the tracking of the running record. 
+- In the event that the application determines that the user is using a different mode of transportation including car, bus or something instead of running, it can pause the tracking of the running record. 
 
 **Variations (Alternative Scenarios)**:
 - None.
@@ -304,13 +306,13 @@
 
 **Scope**: Running application's reward system.
 
-**Level**: User goal level.
+**Level**: User.
 
-**Precondition**: User completes missions or participates in races.
+**Precondition**: User completes participates in races.
 
 **Success End**: User earns experience points (exp) and badges.
 
-**Failure End**: User does not earn rewards or badges.
+**Failure End**: User does not earn rewards or badges even though the conditions fulfilled.
 
 **Trigger**: User completes missions or participates in races.
 
@@ -344,7 +346,7 @@
 
 **Main Success Scenario**:
 1. User accesses the history section of the application.
-2. User views their running records, including past distances, times, and performance trends.
+2. User views their running records, including past distances, times, calroreis as monthly or daily view.
 
 **Extensions (Error Scenarios)**:
 - None.
