@@ -473,32 +473,47 @@ These non-functional requirements ensure that the app not only meets the functio
 
 
 ## User Interface Requirements
-### All Screens with arrows
-<img src="./docs/images/WireFrame - All Screens.png">
 
-### Start Screen
-<img src="./docs/images/WireFrame_Specific_Start Screen.png">
+### Log In Screens (Start Screen)
+<img width="290" alt="로그인1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/aec3e0cd-91ff-4d17-adcc-700803edb27f">
 
 ### Sign Up Screens
-<img src="./docs/images/WireFrame_Specific_Sign Up.png">
+<img width="290" alt="회원가입1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/41d47c53-b6b3-4d65-a801-c8a8df4884e3">
+<img width="290" alt="회원가입2" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/c679604e-f79b-4283-812d-50375d4cb5f7">
+<img width="290" alt="회원가입3" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/33823b7f-858c-4771-a4e8-860f5e527ce4">
 
-### Sign In Screens
-<img src="./docs/images/WireFrame_Specific_Sign In.png">
+### Find ID Screens
+<img width="290" alt="아이디찾기1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/c2c8d945-d1d2-4119-ae73-4ebef52da150">
 
 ### Find Password Screens
-<img src="./docs/images/WireFrame_Specific_Find Password.png">
+<img width="290" alt="비밀번호찾기1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/9307413c-50bb-413c-a835-24fb325762f0">
 
-### Main Screen & Missions Screen
-<img src="./docs/images/WireFrame_Specific_Main Screen & Missions Screen.png">
+
+### Main Screen
+<img width="290" alt="홈화면1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/628a34b1-4461-44e2-8750-5ef370161fad">
+
 
 ### MyPage Screens
-<img src="./docs/images/WireFrame_Specific_MyPage.png">
+<img width="290" alt="마이페이지1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/685e250c-3f60-47a4-905a-4914ac818719">
+<img width="290" alt="마이페이지2" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/72d83161-b40b-448b-a017-2c337ae530ca">
+
 
 ### Single Mode Screens
-<img src="./docs/images/WireFrame_Specific_Single Mode.png">
+<img width="290" alt="싱글모드1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/76d2fbc2-da2a-4953-a9d3-a692253957fe">
+<img width="290" alt="싱글모드2" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/bbabe0a0-5348-41fc-83cc-3f05410bfa05">
+<img width="290" alt="싱글모드3" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/7a21cff5-b2d4-4e27-9104-966e78656fb1">
+<img width="290" alt="싱글모드4" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/81e87d4a-ebed-48ab-9814-708fdb40bc36">
+<img width="290" alt="싱글모드5" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/a2cdc8be-b5c4-44b4-ac20-2a3a35f4f9f0">
+<img width="290" alt="싱글모드6" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/8ef18e01-a77c-489d-9862-90c8c03078bf">
+<img width="290" alt="싱글모드7" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/3cd6b752-61c6-4e78-9e17-afb0a1878a03">
+<img width="290" alt="싱글모드8" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/6695d8be-7d9b-4b2e-9a01-4e9473cdedc6">
 
 ### Multi Mode Screens
-<img src="./docs/images/WireFrame_Specific_Multi Mode.png">
+<img width="290" alt="멀티모드1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/5ad19441-8d01-4879-baaa-15b5d6f95805">
+<img width="290" alt="멀티모드2" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/16819457-f324-45c5-9f0c-97ef3288b607">
+<img width="290" alt="멀티모드3" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/aa11909e-9070-498d-873a-f95066d01352">
+<img width="290" alt="멀티모드4" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/23625976-ef2d-4669-bc3b-7b174128b3f5">
+<img width="290" alt="멀티모드5" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/c1b17d6e-2422-4371-8ca7-0779ff05f8a0">
 
 ### History Screen
-<img src="./docs/images/WireFrame_Specific_History.png">
+<img width="290" alt="히스토리1" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/101039305/58ec672a-9baf-40f7-9f58-d73d4914ab06">
