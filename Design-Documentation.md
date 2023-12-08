@@ -42,6 +42,24 @@ Details will be provided later
 |history|  api/user/history | get user history | save user history |  x | x  |
 || api/user/badges | get badges of a user | save new badge of a user | x  | x |
 
+
+**Mission Implementation** 
+
+Dataset : FitRec-Project Dataset (https://sites.google.com/eng.ucsd.edu/fitrec-project/home) (Jianmo Ni, Larry Muhlstein, Julian McAuley, "[Modeling heart rate and activity data for personalized fitness recommendation](https://dl.acm.org/doi/fullHtml/10.1145/3308558.3313643)", in Proc. of the 2019 World Wide Web Conference (WWW'19), San Francisco, US, May. 2019.
+Data Cleansing & Preprocessing: The records corresponding to running & users with more than 5 records were included. After removing some outliers, (Total records: 70299) it was not running data that grew as desired, but actual records of people running were collected aimlessly. To prevent severe fluctuations and output decreasing, we take Exponentially Weighted Moving Average(EWMA) for input.
+Model Structure : Simple RNN (1 Layer)
+input : 20 continuous running records (distance & time) 
+label : next running's distance/time
+
+***Cold Start Problem***
+Since the next recommendation can only be created when the user has a record, a 12-minute run is provided as a goal for users without a record.
+In the case of 12-minute running, criterion validity has been proven in various ways (including experiments with Koreans.)
+유영란.(2011).최대산소 섭취량을 예측하기 위한 셔틀런 검사와 Cooper 12분 달리기의 준거타당도.한국체육측정평가학회지,13(2),95-104.
+It is also used at public health centers in Korea to measure cardiorespiratory fitness.
+https://www.ydp.go.kr/health/contents.do?key=3648&
+In the case of a 12-minute run, the evaluation criteria are different for each age group. So according to research showing that obesity is the cause of decreased metabolic ability, the higher the user's BMI, the lower the goal by one grade in the evaluation standard.
+윤주, 신진희, 김경수, 박진희, 송찬희, 최환석, 염근상. (2003). 비만지표와 체력요인의 상관성. Korean Journal of Family Medicine, 24(3), 9-278
+
 ## Testing Plan
 
 ### 1. Unit Testing & Integration Testing
