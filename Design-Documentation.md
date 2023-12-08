@@ -6,8 +6,7 @@
 ## System Design
 
 ### System Architecture
-
-<img src="./docs/images/System Architecture.png">
+<img width="1054" alt="Sysyem Architecture" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/d123ea41-d930-4d38-9bbc-84b834e03e9c">
 
 Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model biding MySQL, and our server will be deployed using AWS.
 
@@ -21,7 +20,7 @@ Furthermore, one of the most crucial aspects we need to implement in creating ou
 
 **Data Models**
 
-<img src="./docs/images/ER_Diagram.png">
+![E-R Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/b17e0100-9995-4597-a93a-c5d2f8bd1c2f)
 
 This is a ER diagram based on Django. Each tables stands for one Django model, and each pair of varaiable name and type in model stands for field.
 ### Implementation Details
