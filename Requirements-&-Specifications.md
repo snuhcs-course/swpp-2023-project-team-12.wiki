@@ -12,7 +12,7 @@
 <br/> &emsp; - People who want to show off their records
 <br/> &emsp; - People who want to build daily running routine
 
-[1] Cho, Inje, Kyriaki Kaplanidou, and Shintaro Sato. (2021). "Gamified Wearable Fitness Tracker for Physical Activity: A Comprehensive Literature Review" Sustainability 13, no. 13: 7017. https://doi.org/10.3390/su13137017
+\* Cho, Inje, Kyriaki Kaplanidou, and Shintaro Sato. (2021). "Gamified Wearable Fitness Tracker for Physical Activity: A Comprehensive Literature Review" Sustainability 13, no. 13: 7017. https://doi.org/10.3390/su13137017
 
 
 ## Competitive Landscape
