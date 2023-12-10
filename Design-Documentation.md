@@ -95,7 +95,7 @@ In the case of a 12-minute run, the evaluation criteria are different for each a
 |:-----:|:--------:|:-------:|
 |   1   |   2.9 km  | 00:20:50|
 
-***-> Adjusted Recommendation: 2.6 km, 20 minutes ***
+***-> New Recommendation: 2.6 km, 20 minutes***
 
 
 2.
