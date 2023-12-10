@@ -7,7 +7,7 @@
 ## System Design
 
 ### System Architecture
-<img width="866" alt="System architecture design" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/ea64b169-d193-4387-8554-9d1e59ebbca3">
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/ea64b169-d193-4387-8554-9d1e59ebbca3" width="60%">
 
 
 Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model biding MySQL, and our server will be deployed using AWS.
@@ -16,24 +16,21 @@ Furthermore, one of the most crucial aspects we need to implement in creating ou
 
 And one of our two main features, the single mission mode, utilizes TensorFlow Lite to recommend learning objectives tailored to the user's experience through a machine learning model designed directly. In the other main feature, the multimode, we implemented real-time socket communication through a socket server designed in Java.
 
-### Class Diagrams and Data Models
+### Class Diagram
 
-**Class Diagram**
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/110530065/e044db0c-b4dd-4f9a-8dd7-50d84a13a7b0" width="60%">
 
-![class_diagram_final](https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/110530065/e044db0c-b4dd-4f9a-8dd7-50d84a13a7b0)
+### Data Models
 
-**Data Models**
-
-![E-R Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/b17e0100-9995-4597-a93a-c5d2f8bd1c2f)
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/b17e0100-9995-4597-a93a-c5d2f8bd1c2f" width="60%">
 
 This is a ER diagram based on Django. Each tables stands for one Django model, and each pair of varaiable name and type in model stands for field.
-### Implementation Details
 
-**Frontend Implementation** 
+### Frontend Implementation
 
 Details will be provided later
 <br/><br/><br/><br/><br/>
-**Backend Implementation** 
+### Backend Implementation
 
 | Model  |API|GET|POST|PUT|DELETE|   
 |---|---|---|---|---|---|
@@ -47,22 +44,66 @@ Details will be provided later
 || api/user/badges | get badges of a user | save new badge of a user | x  | x |
 
 
-**Mission Implementation** 
+### Mission Implementation
+  
+**Model Structure**: Recurrent Neural Net  
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/110530065/60b029b8-4eff-45b1-81bb-f45eb4e1449d" width="30%"> 
 
-Dataset : FitRec-Project Dataset (https://sites.google.com/eng.ucsd.edu/fitrec-project/home) (Jianmo Ni, Larry Muhlstein, Julian McAuley, "[Modeling heart rate and activity data for personalized fitness recommendation](https://dl.acm.org/doi/fullHtml/10.1145/3308558.3313643)", in Proc. of the 2019 World Wide Web Conference (WWW'19), San Francisco, US, May. 2019.
-Data Cleansing & Preprocessing: The records corresponding to running & users with more than 5 records were included. After removing some outliers, (Total records: 70299) it was not running data that grew as desired, but actual records of people running were collected aimlessly. To prevent severe fluctuations and output decreasing, we take Exponentially Weighted Moving Average(EWMA) for input.
-Model Structure : Simple RNN (1 Layer)
-input : 20 continuous running records (distance & time) 
-label : next running's distance/time
+**Dataset**: [FitRec-Project Dataset](https://sites.google.com/eng.ucsd.edu/fitrec-project/home)  
+Data includes multiple sources of sequential sensor data such as heart rate, speed, GPS as well as sport type, user gender and weather condition. Our team used only selected features from dataset.
+(Jianmo Ni, Larry Muhlstein, Julian McAuley, "[Modeling heart rate and activity data for personalized fitness recommendation](https://dl.acm.org/doi/fullHtml/10.1145/3308558.3313643)", in Proc. of the 2019 World Wide Web Conference (WWW'19), San Francisco, US, May 2019.)
 
-***Cold Start Problem***
+**Data Cleansing & Preprocessing**:
+The records corresponding to running & users with more than 5 records were included. After removing some outliers (Total records: 70299), it was not running data that grew as desired, but actual records of people running were collected aimlessly. To prevent severe fluctuations and output decreasing, we take Exponentially Weighted Moving Average (EWMA) for input. This design choice is theoretically backed up by the assumption that random factors on dataset such as runner's condition, weather, etc are unpredictable, however will indeed have zero expected value on average.
+
+**Input**: 20 continuous running records (distance & time)  
+**Label**: Next running's distance/time
+
+**Training**: Trained for 30 epochs by adap optimizer with learning rate 0.01
+
+**Test result**: <br/>
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/110530065/20115c04-0eaa-4d4a-af1f-12bda657215e" width="60%"> 
+
+**Inference**:
+recommendation model suggests future running goals based on the most recent 20 running records. After converting it to TensorFlow Lite, the goal recommendations for each user are executed ***on-device***. The reason for this is, first, a longer data transmission path would negatively impact the user experience, and second, there are concerns about privacy invasion regarding running records.
+ 
+**Cold Start Problem**:
 Since the next recommendation can only be created when the user has a record, a 12-minute run is provided as a goal for users without a record.
-In the case of 12-minute running, criterion validity has been proven in various ways (including experiments with Koreans.)
-유영란.(2011).최대산소 섭취량을 예측하기 위한 셔틀런 검사와 Cooper 12분 달리기의 준거타당도.한국체육측정평가학회지,13(2),95-104.
+In the case of 12-minute running, criterion validity has been proven in various ways
+***(유영란.(2011).최대산소 섭취량을 예측하기 위한 셔틀런 검사와 Cooper 12분 달리기의 준거타당도.한국체육측정평가학회지,13(2),95-104.)***
 It is also used at public health centers in Korea to measure cardiorespiratory fitness.
-https://www.ydp.go.kr/health/contents.do?key=3648&
+***(https://www.ydp.go.kr/health/contents.do?key=3648&)***
 In the case of a 12-minute run, the evaluation criteria are different for each age group. So according to research showing that obesity is the cause of decreased metabolic ability, the higher the user's BMI, the lower the goal by one grade in the evaluation standard.
-윤주, 신진희, 김경수, 박진희, 송찬희, 최환석, 염근상. (2003). 비만지표와 체력요인의 상관성. Korean Journal of Family Medicine, 24(3), 9-278
+***(정윤주, 신진희, 김경수, 박진희, 송찬희, 최환석, 염근상. (2003). 비만지표와 체력요인의 상관성. Korean Journal of Family Medicine, 24(3), 9-278)***
+
+**Actual Recommendation Example**  
+
+| Trial | Distance | Duration |
+|:-----:|:--------:|:-------:|
+|   1   |   2.2 km  | 00:13:20|
+|   2   |   2.3 km  | 00:13:20|
+|   3   |   2.4 km  | 00:13:20|
+|   4   |   3.0 km  | 00:13:20|
+|   5   |   3.5 km  | 00:13:20|
+
+***-> Recommendation: 2.7 km, 14 minutes***
+
+1. If the user, who received the above recommendation, runs 1 km in the same duration  
+
+| Trial | Distance | Duration |
+|:-----:|:--------:|:-------:|
+|   1   |   2.1 km  | 00:12:00|
+
+***-> Adjusted Recommendation: 2.1 km, 12 minutes (Goal Decreased)***
+
+2. If the user, who received the 2.1 km, 12 minutes recommendation, runs 2.4 km or 2.7 km  
+
+| Trial | Distance | Duration |
+|:-----:|:--------:|:-------:|
+|   2   |   2.3 km  | 00:13:00|
+
+***-> Adjusted Recommendation: 2.3 km, 13 minutes (Goal Increased)***
+
 
 ## Testing Plan
 
@@ -77,6 +118,9 @@ Main business logics and complicated logics are implemented in Django view and s
 
 - Django
   - python unit test
+
+<img src = "https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/110530065/e3107626-5b1f-452f-9687-e90964876d5a" width="30%" height="30%">
+
 
 ### 2. User Stories & User Acceptance Testing
 
