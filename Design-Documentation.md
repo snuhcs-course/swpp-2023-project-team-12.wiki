@@ -100,7 +100,7 @@ In the case of a 12-minute run, the evaluation criteria are different for each a
 
 ***-> Recommendation: 2.7 km, 14 minutes***
 
-1. If the user, who received the above 2nd recommendation, runs 1 km in the same duration  
+2-1. If the user, who received the above 2nd recommendation, runs 1 km in the same duration  
 
 | Trial | Distance | Duration |
 |:-----:|:--------:|:-------:|
@@ -108,7 +108,7 @@ In the case of a 12-minute run, the evaluation criteria are different for each a
 
 ***-> Adjusted Recommendation: 2.1 km, 12 minutes (Goal Decreased)***
 
-2. If the user, who received the 2.1 km, 12 minutes recommendation, runs 2.4 km or 2.7 km  
+2-2. If the user, who received the 2.1 km, 12 minutes recommendation, runs 2.4 km or 2.7 km  
 
 | Trial | Distance | Duration |
 |:-----:|:--------:|:-------:|
