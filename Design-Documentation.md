@@ -6,11 +6,14 @@
 ## System Design
 
 ### System Architecture
-<img width="1054" alt="Sysyem Architecture" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/d123ea41-d930-4d38-9bbc-84b834e03e9c">
+<img width="866" alt="System architecture design" src="https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/78680461/ea64b169-d193-4387-8554-9d1e59ebbca3">
+
 
 Our project consists of frontend and backend, and it will depend on external services for some features. Screen view will be implemented with Android Studio. Backend will be built using Django, with model biding MySQL, and our server will be deployed using AWS.
 
 Furthermore, one of the most crucial aspects we need to implement in creating our application is real-time tracking of the user's location and determining whether the user is actually running or using another mode of transportation. To achieve this, we intend to utilize the Google Maps API and the Activity Transition API. By leveraging these tools, we anticipate that we will be able to provide users with more accurate information.
+
+And one of our two main features, the single mission mode, utilizes TensorFlow Lite to recommend learning objectives tailored to the user's experience through a machine learning model designed directly. In the other main feature, the multimode, we implemented real-time socket communication through a socket server designed in Java.
 
 ### Class Diagrams and Data Models
 
