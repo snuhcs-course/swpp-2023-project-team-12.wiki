@@ -78,6 +78,17 @@ In the case of a 12-minute run, the evaluation criteria are different for each a
 
 **Actual Recommendation Example**  
 
+1. 
+| Trial | Distance | Duration |
+|:-----:|:--------:|:-------:|
+|   1   |   2.1 km  | 00:13:20|
+|   2   |   2.2 km  | 00:15:00|
+|   3   |   2.3 km  | 00:15:00|
+|   4   |   2.4 km  | 00:15:50|
+|   5   |   3.0 km  | 00:24:30|
+***-> Recommendation: 2.5 km, 17 minutes***
+
+2.
 | Trial | Distance | Duration |
 |:-----:|:--------:|:-------:|
 |   1   |   2.2 km  | 00:13:20|
@@ -88,7 +99,7 @@ In the case of a 12-minute run, the evaluation criteria are different for each a
 
 ***-> Recommendation: 2.7 km, 14 minutes***
 
-1. If the user, who received the above recommendation, runs 1 km in the same duration  
+1. If the user, who received the above 2nd recommendation, runs 1 km in the same duration  
 
 | Trial | Distance | Duration |
 |:-----:|:--------:|:-------:|
