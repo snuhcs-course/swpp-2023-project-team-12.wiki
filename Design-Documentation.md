@@ -89,6 +89,15 @@ In the case of a 12-minute run, the evaluation criteria are different for each a
 
 ***-> Recommendation: 2.5 km, 17 minutes***
 
+1-1. If the user, who received the above 1st recommendation, runs 2.9 km / 20:50 min  
+
+| Trial | Distance | Duration |
+|:-----:|:--------:|:-------:|
+|   1   |   2.9 km  | 00:20:50|
+
+***-> Adjusted Recommendation: 2.6 km, 20 minutes ***
+
+
 2.
 | Trial | Distance | Duration |
 |:-----:|:--------:|:-------:|
