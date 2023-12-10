@@ -1,4 +1,5 @@
 ## Document Revision History
+[Design Documentation - 2023/12/10, version 1.4] : Final change for submission <br/>
 [Design Documentation - 2023/12/3, version 1.3] : User Story Updated and minor change <br/>
 [Design Documentation - 2023/11/12, version 1.2] : User Story Updated <br/>
 [Design Documentation - 2023/10/22, version 1.1] : Mission Updated <br/>
@@ -19,7 +20,7 @@ And one of our two main features, the single mission mode, utilizes TensorFlow L
 
 **Class Diagram**
 
-<img src="./docs/images/Class Diagram.png">
+![class_diagram_final](https://github.com/snuhcs-course/swpp-2023-project-team-12/assets/110530065/e044db0c-b4dd-4f9a-8dd7-50d84a13a7b0)
 
 **Data Models**
 
