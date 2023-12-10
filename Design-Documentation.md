@@ -28,8 +28,83 @@ This is a ER diagram based on Django. Each tables stands for one Django model, a
 
 ### Frontend Implementation
 
-Details will be provided later
-<br/><br/><br/><br/><br/>
+#### LoginActivity
+- postLoginData() : posts login data to the server and retrieves user information.
+
+#### ResetPasswordActivity
+- sendMail() : sends a temporary password to the user's email after verifying their identity.
+
+#### MainActivity
+- permissionCheck() : checks if all required permissions are granted.
+- showPermissionDialog() : displays a dialog if any permissions are not granted, prompting the user to grant them.
+
+#### SignUpActivity
+- postSignUpData() : sends user-provided sign-up data to the server for account creation.
+
+#### FindIdActivity
+- findUserName() : finds and retrieves the user's ID using their email address.
+
+#### SingleModeFragment
+- sumQueue() : processes the accumulated data in a queue.
+- showModeChoice() : presents the user with the different available modes of single-mode play to choose from.
+- showCustomDialog() : presents a custom dialog box to the user.
+- showMarathonDialog() : shows the marathon dialog for marathon mode options.
+- showTimeAttackDialog() : displays the time attack mode dialog for the user.
+- setRunningStart() : prepares and sets the running activity to start.
+- saveHistoryDataOnSingleMode() : saves the activity data once the single mode session is completed.
+- getMission() : fetches the current mission or task for the user.
+- finishPlaySingleMode() : concludes the single mode session.
+
+#### MultiModeFragment
+- showModal() : displays a modal window for additional information or actions in the multiplayer mode.
+- navigateRoomWait() : manages the navigation and UI updates during the waiting time in a multiplayer room.
+- getRoomListTask() : retrieves a list of available multiplayer rooms for the user to join.
+- sendRoomInfoTask() : sends the selected room information to the server to join a multiplayer game session.
+
+#### MultiModeWaitFragment
+- startGame() : initiates the multiplayer game.
+- showExitDialog() : displays a dialog when a user attempts to exit the multiplayer session.
+- updateParticipantCount() : updates the current count of participants in the room.
+- addUserNameToWaitingList() : adds a new user's name to the waiting list for a room.
+- makeNotification() : creates notifications for multiplayer session events.
+- removeUserNameFromWaitingList() : removes a user's name from the waiting list.
+
+#### HomeFragment
+- getRandomQuotes() : selects and displays a random motivational quote to the user.
+
+#### HistoryFragment
+- loadMonthlyData() : loads the user's activity data for the current month.
+- parseStringToCalendar() : converts string data into a Calendar object.
+- updateUIWithMonthlyData() : refreshes the user interface with the monthly data.
+- loadDailyData() : retrieves and loads the user's daily activity data.
+- updateUIWithDailyData() : updates the interface with the daily data.
+- findDailyData() : searches for and finds the data pertaining to the current day.
+- formatDuration() : formats the time duration data into a readable format.
+- addMarkerForDaysWithHistory() : adds a visual marker on the calendar for days with recorded activity.
+- resetDailyUI() : resets the daily UI elements for a new day's data.
+
+#### UserSettingFragment
+- logoutUser() : logs the user out of the application and redirects to the LoginActivity.
+- uploadImageToServer() : uploads a selected image to the server as the user's profile picture.
+- updateProfileImageView() : updates the display with the new profile image.
+- updateBadge() : refreshes the display of the user's achievement badges.
+- openImageChooser() : opens an interface for the user to select an image for their profile.
+
+#### MultiModePlayFragment
+- sumQueue() : Processes queued data for the game.
+- showExitGameDialog() : Displays a dialog when exiting the game.
+- updateTop3UserDistance() : Updates the leaderboard with the top three players' distances.
+- saveHistoryData() : Saves the current game's data to the player's history.
+- saveGroupHistoryData() : Saves multiplayer game data related to group activity.
+- calculateMedian() : Calculates the median value of a data set, such as player scores.
+- transitionToResultFragment() : Transitions the view to show the game results.
+- startRemainTimer() : Starts a timer for remaining time in the game session.
+
+#### MultiModeResultFragment
+- showExitResultDialog() : Presents a dialog box when attempting to exit the result screen.
+- updateTop3UserDistance() : Refreshes the leaderboard for the top three distances.
+- showLevelUpDialog() : Displays a dialog if the player levels up after the game.
+
 ### Backend Implementation
 
 | Model  |API|GET|POST|PUT|DELETE|   
