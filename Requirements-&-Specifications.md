@@ -6,13 +6,14 @@
 ## Project Abstract
 &emsp;It is an application that motivates people who want to run in various ways, helping them lead healthier lives. In response to studies showing that gamified fitness enhances user motivation* and the growing demands for personal training, the project propose two modes of running : single mode and multi mode running. In Single Mode, users can track their running distance, pace, elapsed time, and more. Additionally, the application offers its own machine learned missions to provide motivation and add fun to running for those who need it or simply want to enjoy a more engaging experience. In Multi-Mode, users can remotely compete in running races with other users in real time. While their competitors may not be physically nearby, we create a virtual space that simulates the experience of running together, enhancing users' performance. Upon successful completion of their runs, It provides them with experience points (exp), badge and history to further motivate their journey to a healthier lifestyle.
 
-* [1] Cho, Inje, Kyriaki Kaplanidou, and Shintaro Sato. (2021). "Gamified Wearable Fitness Tracker for Physical Activity: A Comprehensive Literature Review" Sustainability 13, no. 13: 7017. https://doi.org/10.3390/su13137017
-
 - Customer
 <br/> &emsp; - Everyone willing to run especially with other people
 <br/> &emsp; - People who need motivation for running 
 <br/> &emsp; - People who want to show off their records
 <br/> &emsp; - People who want to build daily running routine
+
+[1] Cho, Inje, Kyriaki Kaplanidou, and Shintaro Sato. (2021). "Gamified Wearable Fitness Tracker for Physical Activity: A Comprehensive Literature Review" Sustainability 13, no. 13: 7017. https://doi.org/10.3390/su13137017
+
 
 ## Competitive Landscape
 
